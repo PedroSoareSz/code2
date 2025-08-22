@@ -3,7 +3,7 @@
   padding: 0;
   box-sizing: border-box;
 }
-:root{
+:root {
   --brand-color: #EF5F4C;
   background-color: #FFFFFF;
   --surface-color: #F5F5F5;
@@ -11,8 +11,22 @@
   --space-transparency: rgba(239, 95, 76, 0.5);
   --text-color: #313131;
   --text-color-secundary: #6C6C6C;
+
+  --font-family:"Poppins", sans-serif;
+  --text-lg:bold 32px/125% var(var(--font-family))
+  --text:
+  --text-md:14px/175% var (var(--font-family))
+  --text-sm:12px/170% var (var(--font-family))
 }
 body{
   color: var(--text-color-secundary);
   background-color: var(--background-color);
 }
+
+
+font-family: Poppins;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+letter-spacing: 0em;
+text-align: left;

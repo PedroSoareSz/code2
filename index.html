@@ -1,12 +1,187 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TravelGram | Perfil de Viagens</title>
-  <link rel="stylesheet" href="styles/index.css">
+  <title>Travelgram - Isabela Torres</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', 'Arial', sans-serif;
+      background: #fafcfd;
+      margin: 0;
+      padding: 0;
+    }
+    .header {
+      background: #fff;
+      display: flex;
+      align-items: center;
+      padding: 24px 42px 12px;
+      border-bottom: 4px solid #20a2d1;
+    }
+    .header-logo {
+      font-family: 'Georgia', serif;
+      font-weight: bold;
+      font-size: 1.32em;
+      color: #ef6a6e;
+      margin-right: 22px;
+    }
+    .header-search {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #888;
+      font-size: 1em;
+    }
+    .profile-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 32px 42px 18px;
+      background: #fff;
+      border-bottom: 4px solid #20a2d1;
+    }
+    .profile-info {
+      flex: 1;
+      margin-left: 24px;
+    }
+    .profile-info h1 {
+      margin: 0 0 8px;
+      font-size: 1.4em;
+      font-weight: 700;
+    }
+    .profile-info p {
+      margin: 0;
+      color: #444;
+      font-size: 1em;
+      line-height: 1.4;
+    }
+    .profile-stats {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      font-size: 0.98em;
+      color: #ef6a6e;
+      min-width: 120px;
+    }
+    .profile-stats span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .profile-photo {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #ebebeb;
+      opacity: 0.2;
+    }
+    .gallery-container {
+      padding: 18px 42px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      background: #fafcfd;
+    }
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(32,162,209,0.10);
+      display: block;
+    }
+    .footer {
+      margin-top: 26px;
+      padding: 16px 42px;
+      font-size: 0.97em;
+      color: #999;
+      display: flex;
+      justify-content: space-between;
+      background: #fff;
+      border-top: 1px solid #ebebeb;
+      letter-spacing: 0.3px;
+    }
+    @media (max-width: 900px) {
+      .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 11px;
+        padding: 14px 12px;
+      
+        
+      }
+      .profile-container, .header, .footer {
+        padding: 18px 16px;
+      }
+    }
+    @media (max-width: 525px) {
+      .gallery-container {
+        grid-template-columns: 1fr;
+        gap: 7px;
+        padding: 10px 3vw;
+      }
+      .profile-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        padding: 12px 3vw;
+      }
+      .footer {
+        padding: 9px 3vw;
+        font-size: 0.90em;
+      }
+      .header {
+        padding: 13px 3vw 8px;
+        font-size: 1em;
+      }
+    }
+  </style>
 </head>
 <body>
-  
+  <div class="header">
+    <span class="header-logo"><img src="assets/Logo.svg" alt=""></span>
+    <div class="header-search">
+      <span>Explorar · Minhas viagens</span>
+      <span style="font-size:1.2em;"><img src="assets/MagnifyingGlass.svg" alt=""></span>
+      <span style="font-size:1.2em;"><img src="assets/banner.png" alt=""></span>
+    </div>
+  </div>
+
+  <div class="profile-container">
+    <img class="profile-photo"  ><img src="assets/Profile pic.jpg" alt="">
+    <div class="profile-info">
+      <h1>Isabela Torres</h1>
+      <p>
+        Amante de viagens, cultura e gastronomia 🌎<br>
+        Aqui compartilho as histórias registradas em cada clique, explorando cantinhos fascinantes do nosso planeta a partir da movimentada cidade de São Paulo. 🏙️
+      </p>
+    </div>
+    <div class="profile-stats">
+      <span><img src="assets/MapPin.svg" alt=""> São Paulo, Brasil</span>
+      <span><img src="assets/AirplaneTilt.svg" alt=""> 37 países</span>
+      <span><img src="assets/Image.svg" alt=""> 240 fotos</span>
+    </div>
+  </div>
+
+  <div class="gallery-container">
+    <div class="gallery-item"><img src="assets/viagem1.png" alt="Paisagem de montanha"></div>
+    <div class="gallery-item"><img src="assets/viagem2.png" alt="Cidade na margem do rio"></div>
+    <div class="gallery-item"><img src="assets/viagem3.png" alt="Ponte famosa"></div>
+    <div class="gallery-item"><img src="assets/viagem4.png" alt="Café na varanda"></div>
+    <div class="gallery-item"><img src="assets/viagem5.png" alt="Casas coloridas na colina"></div>
+    <div class="gallery-item"><img src="assets/viagem6.png" alt="Vista azul do mar"></div>
+    <div class="gallery-item"><img src="assets/viagem7.png" alt="Ponte sobre o rio"></div>
+    <div class="gallery-item"><img src="assets/viagem8.png" alt="Catedral imponente"></div>
+    <div class="gallery-item"><img src="assets/viagem9.png" alt="Rua charmosa"></div>
+    <div class="gallery-item"><img src="assets/viagem10.png" alt="Scooter e mesa ao ar livre"></div>
+    <div class="gallery-item"><img src="assets/viagem11.png" alt="Mesa com comida e bebidas"></div>
+    <div class="gallery-item"><img src="assets/viagem12.png" alt="Coliseu de Roma"></div>
+  </div>
+
+  <div class="footer">
+    <div>Travelgram © 2024</div>
+    <div>Termos de uso · Política de privacidade</div>
+  </div>
 </body>
 </html>
